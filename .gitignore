@@ -1,0 +1,16 @@
+# PyInstaller Build Clutter
+build/
+dist/
+*.spec
+pyinstaller.exe
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Local Media Test Folders
+test_videos/
+sample_images/
+
+# External Binaries
+ffmpeg.exe
